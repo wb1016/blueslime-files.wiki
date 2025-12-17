@@ -1,1 +1,6 @@
-Welcome to the blueslime-files wiki!
+1. [초기 설정](https://github.com/wb1016/blueslime-files/wiki/%EC%B4%88%EA%B8%B0-%EC%84%A4%EC%A0%95)
+2. [트래커 연결하기](https://github.com/wb1016/blueslime-files/wiki/%ED%8A%B8%EB%9E%98%EC%BB%A4-%EC%97%B0%EA%B2%B0%ED%95%98%EA%B8%B0)
+3. [트래커 설정하기](https://github.com/wb1016/blueslime-files/wiki/%ED%8A%B8%EB%9E%98%EC%BB%A4-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
+4. [트래커 착용하기](https://github.com/wb1016/blueslime-files/wiki/%ED%8A%B8%EB%9E%98%EC%BB%A4-%EC%B0%A9%EC%9A%A9%ED%95%98%EA%B8%B0)
+5. [신체 비율 측정](https://github.com/wb1016/blueslime-files/wiki/%EC%8B%A0%EC%B2%B4-%EB%B9%84%EC%9C%A8-%EC%84%A4%EC%A0%95)
+6. [리셋 단축키 설정하기](https://github.com/wb1016/blueslime-files/wiki/%EB%A6%AC%EC%85%8B-%EB%8B%A8%EC%B6%95%ED%82%A4-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
