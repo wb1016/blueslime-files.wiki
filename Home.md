@@ -13,7 +13,7 @@
 ## 버전 선택
 ![](https://github.com/user-attachments/assets/c05c114b-ae23-4a9f-bf55-bb16e4dfb3fc)
 ## IMU 설정
-![](https://github.com/user-attachments/assets/402164d8-4298-45e2-af20-e4684bf63483)
+![](https://github.com/user-attachments/assets/bfd99f44-8917-45bf-b30f-81a7d7dad62f)
 ## 펌웨어 플래시
 WiFi 설정은 하지 않아도 됨.
 ![](https://github.com/user-attachments/assets/821ed1b3-4279-4b26-b051-813288f656f4)
